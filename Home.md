@@ -4,4 +4,5 @@
 
 これ何?→[生態ピラミッド2とは](https://github.com/shunby/Seitai2/wiki/about)  
 最近の更新が知りたい→[更新履歴](https://github.com/shunby/Seitai2/wiki/updates)  
-開発者用→[開発者用ガイド](https://github.com/shunby/Seitai2/wiki/developer's guide)  
+開発者用→[開発者用ガイド](https://github.com/shunby/Seitai2/wiki/developer's_guide)  
+プレイしたい→[遊び方](https://github.com/shunby/Seitai2/wiki/how_to_play)  
