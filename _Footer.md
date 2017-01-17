@@ -1,1 +1,1 @@
-Test footer Test footer Test footer Test footer Test footer Test footer Test footer Test footer Test footer 
+[ダウンロード](http://github.com/shunby/Seitai2/release)
