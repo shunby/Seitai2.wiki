@@ -1,1 +1,1 @@
-[ダウンロード](http://github.com/shunby/Seitai2/release)
+[ダウンロード](http://github.com/shunby/Seitai2/releases)
