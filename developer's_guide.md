@@ -2,7 +2,8 @@
 ## Gitの準備
 
 ### windows
-1. [ここ](https://git-for-windows.github.io/)からGit for windows をダウンロード(そこそこ時間がかかります)
+1. [ここ](https://git-for-windows.github.io/)からGit for windows をダウンロード(そこそこ時間がかかります)　　
+
 1. ダウンロードしたファイルを実行し、gitをインストールする
 1. インストールが完了したら、好きなフォルダ(C:直下など)に、作業用フォルダを作成する
 1. 作業用フォルダに移動し、右クリックメニューからgit bash を選択
