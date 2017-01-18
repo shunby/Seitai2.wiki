@@ -1,3 +1,4 @@
+![sample img](https://github.com/shunby/Seitai2/blob/master/wiki/img/image-sample.png)
 # SeitaiPyramid2 wiki
 このwikiは、製作者が適当に作ったテスト用wikiです。  
 気が向いたら何か追加されるかもしれません。
