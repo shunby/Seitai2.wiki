@@ -8,7 +8,7 @@
 ![git website](https://github.com/shunby/Seitai2/blob/master/wiki/img/git-website.png)
 1. インストールが完了したら、好きなフォルダ(C:直下など)に、作業用フォルダを作成する
 1. 作業用フォルダに移動し、右クリックメニューからgit bash を選択  
-
+![open gitbash](https://github.com/shunby/Seitai2/blob/master/wiki/img/open_gitbash.png)
 1. 出てきた黒い画面に`git clone https://github.com/shunby/Seitai2.git`と打ち込む  
 ![git usecmd](https://github.com/shunby/Seitai2/blob/master/wiki/img/git_use_cmd.png)
 
